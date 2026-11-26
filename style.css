@@ -1,0 +1,178 @@
+/* Paleta de Cores Oficial WEG */
+:root {
+    --weg-blue-primary: #00579D;   /* Azul Institucional WEG */
+    --weg-blue-dark: #003B6F;      /* Azul Profundo para gradientes e hover */
+    --weg-blue-accent: #0090D4;    /* Azul Claro Tecnológico */
+    --bg-page: #F4F7FA;            /* Cinza-azulado muito claro para fundo */
+    --bg-card: #FFFFFF;            /* Branco puro para cartões */
+    --text-main: #1E293B;          /* Cinza escuro para leitura confortável */
+    --text-muted: #475569;         /* Cinza médio para subtítulos */
+    --border-color: #E2E8F0;       /* Borda sutil */
+    --code-bg: #0F172A;            /* Fundo escuro para bloco de código */
+    --code-text: #E2E8F0;          /* Texto claro para código */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Cabeçalho */
+.header {
+    background: linear-gradient(135deg, var(--weg-blue-primary) 0%, var(--weg-blue-dark) 100%);
+    color: #FFFFFF;
+    padding: 48px 0;
+    border-bottom: 5px solid var(--weg-blue-accent);
+}
+
+.badge {
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 16px;
+}
+
+.header h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: #DCEAF7;
+    max-width: 720px;
+}
+
+/* Conteúdo Principal e Cartões */
+main {
+    padding: 36px 0;
+}
+
+.card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 28px 32px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 6px rgba(0, 87, 157, 0.05);
+}
+
+.context-card {
+    border-left: 5px solid var(--weg-blue-primary);
+}
+
+.card h2 {
+    color: var(--weg-blue-primary);
+    font-size: 1.45rem;
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.card p {
+    margin-bottom: 12px;
+    color: var(--text-main);
+}
+
+.card p:last-child {
+    margin-bottom: 0;
+}
+
+.section-intro {
+    color: var(--text-muted);
+    margin-bottom: 20px !important;
+}
+
+/* Grade de Explicação */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 18px;
+    margin-top: 16px;
+}
+
+.feature-box {
+    background-color: var(--bg-page);
+    border: 1px solid var(--border-color);
+    border-top: 3px solid var(--weg-blue-accent);
+    border-radius: 6px;
+    padding: 18px;
+}
+
+.feature-box h3 {
+    color: var(--weg-blue-dark);
+    font-size: 1.05rem;
+    margin-bottom: 8px;
+}
+
+.feature-box p {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
+
+/* Formatação de Código */
+code {
+    font-family: 'Consolas', 'Courier New', monospace;
+    background-color: #E2E8F0;
+    color: var(--weg-blue-dark);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.9em;
+}
+
+pre {
+    background-color: var(--code-bg);
+    color: var(--code-text);
+    padding: 20px;
+    border-radius: 6px;
+    overflow-x: auto;
+    border-left: 4px solid var(--weg-blue-accent);
+}
+
+pre code {
+    background-color: transparent;
+    color: inherit;
+    padding: 0;
+    font-size: 0.92rem;
+    line-height: 1.5;
+}
+
+/* Rodapé */
+.footer {
+    background-color: #E8EEF5;
+    border-top: 1px solid var(--border-color);
+    padding: 24px 0;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    .header h1 {
+        font-size: 1.7rem;
+    }
+    .card {
+        padding: 20px;
+    }
+}
